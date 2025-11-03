@@ -60,6 +60,7 @@ class Program
         }
         var startRooms = new string[4];
         var goalRooms = new string[4];
+        
         for (var r = 0; r < 4; r++)
         {
             var sb = new StringBuilder();
